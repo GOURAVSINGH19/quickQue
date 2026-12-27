@@ -1,0 +1,13 @@
+services:
+  postgres:
+    image: postgres:18
+    environment:
+      POSTGRES_USER: quickops
+      POSTGRES_PASSWORD: quickops
+      POSTGRES_DB: quickops
+    ports:
+      - "5433:5432"
+    volumes:
+      - quickops-pg:/var/lib/postgresql
+volumes:
+  quickops-pg:
